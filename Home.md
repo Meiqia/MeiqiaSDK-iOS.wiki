@@ -1,9 +1,41 @@
-美洽 SDK 拆分后的文档
+## 功能介绍
 
-* [SDK - 简介](https://github.com/Meiqia/MeiqiaSDK-iOS/wiki/SDK-%E7%AE%80%E4%BB%8B)
-* [快速集成](https://github.com/Meiqia/MeiqiaSDK-iOS/wiki/%E5%BF%AB%E9%80%9F%E9%9B%86%E6%88%90)
-* [推送配置](https://github.com/Meiqia/MeiqiaSDK-iOS/wiki/%E6%8E%A8%E9%80%81%E9%85%8D%E7%BD%AE)
-* [工作流程](https://github.com/Meiqia/MeiqiaSDK-iOS/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
-* [详细集成](https://github.com/Meiqia/MeiqiaSDK-iOS/wiki/%E8%AF%A6%E7%BB%86%E9%9B%86%E6%88%90)
-* [更新日志](https://github.com/Meiqia/MeiqiaSDK-iOS/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
-* [FAQ](https://github.com/Meiqia/MeiqiaSDK-iOS/wiki/FAQ)
+美洽 SDK 是一款能帮助 App 增加「在线帮助」功能的 SDK。
+
+以下是美洽 SDK 支持的功能：
+* 支持在线聊天，内容包括文字、图片、语音
+* 支持发送留言
+* 支持界面自定义，界面完全开放源代码
+* 支持绑定开发者的用户系统和美洽顾客系统
+* 支持多设备的历史消息同步
+* 支持上传顾客的自定义信息
+* 支持新建顾客
+* 支持应用内推送聊天消息
+* 支持正在输入功能
+* 支持修改当前顾客在线/离线状态
+* 支持结束当前对话
+* 支持给顾客打标签
+* 支持给客服评价
+* 支持指定分配客服和客服组，以及设定分配规则
+* 支持国际化
+* 聊天界面开源
+
+## 系统支持
+
+Android 支持 2.3 以上。
+
+iOS 支持 6.0 以上。
+
+## 常用场景
+
+### 电商的使用场景
+
+类似淘宝的阿里旺旺，你可以在你的电商 App 里方便的加入客服功能，我们提供了下面的体验 Demo，欢迎下载试用。
+
+[电商 Demo](https://github.com/bingoogolapple/Meiqia-SDK-Android-UE-EC)
+
+### 游戏的使用场景
+
+我们 SDK 支持横屏，你可以在横屏的游戏里方便调出客服，我们提供了下面的体验 Demo，欢迎试用。
+
+[游戏 Demo](https://github.com/ksxkq/MQGameDemo)
