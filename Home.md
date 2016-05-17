@@ -1,3 +1,6 @@
+
+![logo](http://meiqia.com/assets/rv/logo_white_background-891b2e962eaded5ca46ad001836e26c89883ab7ef8d1467e58c7e3737644932b.png)
+
 ## 功能介绍
 
 美洽 SDK 是一款能帮助 App 增加「在线帮助」功能的 SDK。
